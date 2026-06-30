@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RyukumaStudio Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>RyukumaStudio's Portfolio</h1>
+      <p>Systems • UIs • Models • Animations • VFX</p>
+    </div>
+  </header>
+
+  <nav class="category-nav">
+    <button data-category="Systems">Systems</button>
+    <button data-category="Models">Models</button>
+    <button data-category="Animations">Animations</button>
+    <button data-category="VFX">VFX</button>
+    <button data-category="UIs">UIs</button>
+  </nav>
+
+  <main id="portfolioContainer"></main>
+
+  <div id="lightbox" class="lightbox">
+    <span id="closeLightbox">&times;</span>
+    <div id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
